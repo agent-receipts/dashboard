@@ -3,7 +3,7 @@ module github.com/agent-receipts/dashboard
 go 1.26.1
 
 require (
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 	obsigna.dev/sdk/go v0.24.0
 )
 
